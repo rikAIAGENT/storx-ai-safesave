@@ -6,13 +6,13 @@ This independent open-source prototype implements [StorX feature request #1](htt
 
 ## Get started in 3 steps
 
-Requires Python 3.11+; use a current patched Python version. Node.js is optional for the JavaScript example. On Windows use PowerShell and `python` instead of `python3`.
+Requires Python 3.12 or newer; use a current patched Python 3.12 or 3.13 release for the pilot. The pinned dependency lock cannot install on Python 3.11. Node.js is optional for the JavaScript example. On Windows use PowerShell and `py -3.12 -m venv .venv` in place of the Unix venv command.
 
 1. Open a terminal and download the project:
    ```sh
    git clone https://github.com/rikAIAGENT/storx-ai-safesave.git
    cd storx-ai-safesave
-   python3 -m venv .venv
+   python3.12 -m venv .venv
    source .venv/bin/activate
    python -m pip install -r requirements.lock
    ```
